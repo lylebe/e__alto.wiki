@@ -6,5 +6,6 @@ Unlike a traditional ALTO server which is the origin of its content, e_alto is i
 
 ## Status
 This project is Alpha and is currently adding tests and fixes as required to pass all test cases in the IETF 93 interop document [Interoperability Testing of the ALTO Protocol](https://datatracker.ietf.org/doc/draft-roome-alto-interop-ietf93/).  It also requires 
+
 1. Coarse grained Endpoint Cost searches (using metrics from a CostMap when no direct measurement between the Endpoints exists).  
 2. Restructuring of the FilterInfo in order to optimize Coarse Grain searches.
