@@ -3,9 +3,8 @@ Like many projects the time to progress to a 1.0 release will be long.  However,
 ## Path to Beta
 _Release Goal:_ Usable ALTO Server
 
-1. Add Coarse grain searches to the Endpoint Cost service.
-2. Pass the ALTO 93 interop tests.
-3. Automatically start the Server.
+1. Pass the ALTO 93 interop tests.
+2. Automatically start the Server.
 
 ## Path to 0.9
 _Release Goal:_ Aggregation of multiple ALTO Servers
